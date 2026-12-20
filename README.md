@@ -1,5 +1,7 @@
 # An Error in the Context Is a Demonstration
 
+**Best Paper Award**, SLM-Agents Workshop, NeurIPS 2026.
+
 Code, tasks, and result files for a controlled measurement of **error
 contagion** in small-model agent trajectories. One error is injected into a
 teacher-forced tool-use trajectory; only later steps that are logically
@@ -43,8 +45,8 @@ additional failures one failure at step `t` causes.
   and per-step clean error names it on two.
 
 Valentin Noël. *An Error in the Context Is a Demonstration.* SLM-Agents:
-1st Workshop on Small Language Models for Agentic Systems, NeurIPS 2026
-(poster).
+1st Workshop on Small Language Models for Agentic Systems, NeurIPS 2026.
+**Best Paper Award.**
 
 ```bibtex
 @inproceedings{noel2026error,
